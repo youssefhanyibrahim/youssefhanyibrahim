@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi, I'm Youssef
 
-<!--
-**youssefhanyibrahim/youssefhanyibrahim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at the German International University in Cairo, specializing in Data Science. Working toward data engineering: building pipelines, learning cloud infrastructure, and getting models out of notebooks and into production.
 
-Here are some ideas to get you started:
+**Currently studying:** DeepLearning.AI Data Engineering Professional Certificate (AWS)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Working with:** Python, SQL, Docker, AWS
+
+**Also know:** Java, C++, HTML / CSS / JavaScript, visual identity design
+
+**Previously:** Intern at Schneider Electric and BSocial
+
+**Reach me:** [LinkedIn](https://linkedin.com/in/youssef-hany-ibrahim)
